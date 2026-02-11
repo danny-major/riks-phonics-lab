@@ -1,3 +1,4 @@
+import Link from "next/link";
 import AppShell from "@/components/AppShell";
 import BigButton from "@/components/BigButton";
 import RikMascot from "@/components/RikMascot";
@@ -15,7 +16,9 @@ export default function Home() {
           <p className="text-foreground">Hi there! Ready to learn some sounds?</p>
         </RikSpeechBubble>
 
-        <BigButton>Start</BigButton>
+        <Link href="/games/phase2">
+          <BigButton>Start</BigButton>
+        </Link>
 
         <RikMascot size={180} />
       </div>
