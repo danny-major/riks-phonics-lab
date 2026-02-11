@@ -46,7 +46,7 @@ export default function Phase2Game() {
   useEffect(() => {
     if (level && status === "playing") {
       // Small delay so voices have time to load on first render
-      const id = setTimeout(() => speak(level.promptText, audioEnabled), 300);
+      const id = setTimeout(() => speak(level.promptText, audioEnabled, "prompt"), 300);
       return () => clearTimeout(id);
     }
   }, [level?.id, status, audioEnabled]);

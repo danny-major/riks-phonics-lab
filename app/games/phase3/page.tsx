@@ -110,7 +110,7 @@ export default function Phase3Game() {
   // Auto-speak prompt on new level
   useEffect(() => {
     if (level && status === "playing") {
-      const id = setTimeout(() => speak(level.promptText, audioEnabled), 300);
+      const id = setTimeout(() => speak(level.promptText, audioEnabled, "prompt"), 300);
       return () => clearTimeout(id);
     }
   }, [level?.id, status, audioEnabled]);

@@ -72,7 +72,7 @@ export default function Phase4Game() {
     if (level && status === "playing") {
       const word = extractTargetWord(level);
       const id = setTimeout(
-        () => speak(`Put the sounds in order for the word: ${word}`, audioEnabled),
+        () => speak(`Put the sounds in order for the word: ${word}`, audioEnabled, "prompt"),
         300,
       );
       return () => clearTimeout(id);
