@@ -16,7 +16,7 @@ export default function Home() {
           <p className="text-foreground">Hi there! Ready to learn some sounds?</p>
         </RikSpeechBubble>
 
-        <Link href="/games/phase2">
+        <Link href="/play">
           <BigButton>Start</BigButton>
         </Link>
 

@@ -5,7 +5,7 @@ import Link from "next/link";
 import AppShell from "@/components/AppShell";
 import LevelScaffold from "@/components/LevelScaffold";
 import BigButton from "@/components/BigButton";
-import RikMascot from "@/components/RikMascot";
+import GameComplete from "@/components/GameComplete";
 import { useGameSession } from "@/lib/useGameSession";
 import { useSettings } from "@/lib/SettingsContext";
 import { speak } from "@/lib/speak";
@@ -157,32 +157,13 @@ export default function Phase4Game() {
   // --- Completion screen ---
   if (session.isComplete) {
     return (
-      <AppShell batteryValue={session.batteryPercent}>
-        <div className="flex flex-col items-center gap-6 text-center animate-pop">
-          <RikMascot size={120} />
-          <h1 className="text-3xl font-extrabold text-primary">
-            Sound Circuits Complete!
-          </h1>
-          <p className="text-lg text-foreground">
-            You got{" "}
-            <span className="font-bold text-success">{session.correctCount}</span>{" "}
-            out of <span className="font-bold">{levels.length}</span> correct!
-          </p>
-          <p className="text-5xl">
-            {session.batteryPercent >= 80
-              ? "⭐"
-              : session.batteryPercent >= 50
-                ? "👍"
-                : "💪"}
-          </p>
-          <div className="flex flex-col gap-3 sm:flex-row">
-            <BigButton onClick={session.reset}>Play Again</BigButton>
-            <Link href="/">
-              <BigButton variant="secondary">Home</BigButton>
-            </Link>
-          </div>
-        </div>
-      </AppShell>
+      <GameComplete
+        title="Sound Circuits Complete!"
+        correctCount={session.correctCount}
+        totalLevels={levels.length}
+        batteryPercent={session.batteryPercent}
+        onReplay={session.reset}
+      />
     );
   }
 
