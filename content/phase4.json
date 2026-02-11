@@ -1,0 +1,147 @@
+{
+  "phase": 4,
+  "title": "Segmenting",
+  "description": "Segment and blend CCVC and CVCC words with adjacent consonants.",
+  "levels": [
+    {
+      "id": "p4-01",
+      "promptText": "How many sounds are in the word 'stop'?",
+      "correctAnswer": "4",
+      "options": ["3", "4", "5", "2"],
+      "imageKey": "🛑"
+    },
+    {
+      "id": "p4-02",
+      "promptText": "How many sounds are in the word 'frog'?",
+      "correctAnswer": "4",
+      "options": ["3", "4", "5", "2"],
+      "imageKey": "🐸"
+    },
+    {
+      "id": "p4-03",
+      "promptText": "Which word starts with two consonant sounds together?",
+      "correctAnswer": "trip",
+      "options": ["trip", "tip", "top", "tap"],
+      "imageKey": "✈️"
+    },
+    {
+      "id": "p4-04",
+      "promptText": "Which word ends with two consonant sounds together?",
+      "correctAnswer": "jump",
+      "options": ["jump", "jam", "jug", "jet"],
+      "imageKey": "🦘"
+    },
+    {
+      "id": "p4-05",
+      "promptText": "How many sounds are in the word 'clap'?",
+      "correctAnswer": "4",
+      "options": ["3", "4", "5", "2"],
+      "imageKey": "👏"
+    },
+    {
+      "id": "p4-06",
+      "promptText": "Which word ends with two consonant sounds together?",
+      "correctAnswer": "hand",
+      "options": ["hand", "had", "ham", "hat"],
+      "imageKey": "✋"
+    },
+    {
+      "id": "p4-07",
+      "promptText": "How many sounds are in the word 'milk'?",
+      "correctAnswer": "4",
+      "options": ["3", "4", "5", "2"],
+      "imageKey": "🥛"
+    },
+    {
+      "id": "p4-08",
+      "promptText": "Which word starts with two consonant sounds together?",
+      "correctAnswer": "drum",
+      "options": ["drum", "dam", "dim", "dip"],
+      "imageKey": "🥁"
+    },
+    {
+      "id": "p4-09",
+      "promptText": "Which word ends with two consonant sounds together?",
+      "correctAnswer": "tent",
+      "options": ["tent", "ten", "tin", "tan"],
+      "imageKey": "⛺"
+    },
+    {
+      "id": "p4-10",
+      "promptText": "How many sounds are in the word 'lamp'?",
+      "correctAnswer": "4",
+      "options": ["3", "4", "5", "2"],
+      "imageKey": "💡"
+    },
+    {
+      "id": "p4-11",
+      "promptText": "Which word starts with two consonant sounds together?",
+      "correctAnswer": "grab",
+      "options": ["grab", "gap", "got", "gum"],
+      "imageKey": "🤲"
+    },
+    {
+      "id": "p4-12",
+      "promptText": "Which word ends with two consonant sounds together?",
+      "correctAnswer": "belt",
+      "options": ["belt", "bell", "bed", "bet"],
+      "imageKey": "👖"
+    },
+    {
+      "id": "p4-13",
+      "promptText": "How many sounds are in the word 'crab'?",
+      "correctAnswer": "4",
+      "options": ["3", "4", "5", "2"],
+      "imageKey": "🦀"
+    },
+    {
+      "id": "p4-14",
+      "promptText": "Which word starts with two consonant sounds together?",
+      "correctAnswer": "swim",
+      "options": ["swim", "sun", "sit", "sob"],
+      "imageKey": "🏊"
+    },
+    {
+      "id": "p4-15",
+      "promptText": "Which word ends with two consonant sounds together?",
+      "correctAnswer": "nest",
+      "options": ["nest", "net", "nap", "nod"],
+      "imageKey": "🪹"
+    },
+    {
+      "id": "p4-16",
+      "promptText": "How many sounds are in the word 'plum'?",
+      "correctAnswer": "4",
+      "options": ["3", "4", "5", "2"],
+      "imageKey": "🫐"
+    },
+    {
+      "id": "p4-17",
+      "promptText": "Which word starts with two consonant sounds together?",
+      "correctAnswer": "spot",
+      "options": ["spot", "sip", "sit", "sob"],
+      "imageKey": "🔴"
+    },
+    {
+      "id": "p4-18",
+      "promptText": "Which word ends with two consonant sounds together?",
+      "correctAnswer": "mend",
+      "options": ["mend", "men", "met", "mud"],
+      "imageKey": "🧵"
+    },
+    {
+      "id": "p4-19",
+      "promptText": "How many sounds are in the word 'desk'?",
+      "correctAnswer": "4",
+      "options": ["3", "4", "5", "2"],
+      "imageKey": "🪑"
+    },
+    {
+      "id": "p4-20",
+      "promptText": "Which word starts with two consonant sounds together?",
+      "correctAnswer": "tram",
+      "options": ["tram", "tap", "tip", "tan"],
+      "imageKey": "🚋"
+    }
+  ]
+}

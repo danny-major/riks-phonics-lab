@@ -1,0 +1,147 @@
+{
+  "phase": 2,
+  "title": "Letter Sounds",
+  "description": "Recognise grapheme–phoneme correspondences for single letters.",
+  "levels": [
+    {
+      "id": "p2-01",
+      "promptText": "Which word starts with the /s/ sound?",
+      "correctAnswer": "sun",
+      "options": ["sun", "bun", "fun", "run"],
+      "imageKey": "☀️"
+    },
+    {
+      "id": "p2-02",
+      "promptText": "Which word starts with the /a/ sound?",
+      "correctAnswer": "ant",
+      "options": ["ant", "hen", "pig", "dog"],
+      "imageKey": "🐜"
+    },
+    {
+      "id": "p2-03",
+      "promptText": "Which word starts with the /t/ sound?",
+      "correctAnswer": "tap",
+      "options": ["tap", "cap", "map", "nap"],
+      "imageKey": "🚰"
+    },
+    {
+      "id": "p2-04",
+      "promptText": "Which word starts with the /p/ sound?",
+      "correctAnswer": "pen",
+      "options": ["pen", "hen", "ten", "den"],
+      "imageKey": "🖊️"
+    },
+    {
+      "id": "p2-05",
+      "promptText": "Which word has the /i/ sound in the middle?",
+      "correctAnswer": "pin",
+      "options": ["pin", "pan", "pen", "pun"],
+      "imageKey": "📌"
+    },
+    {
+      "id": "p2-06",
+      "promptText": "Which word starts with the /n/ sound?",
+      "correctAnswer": "net",
+      "options": ["net", "pet", "set", "wet"],
+      "imageKey": "🥅"
+    },
+    {
+      "id": "p2-07",
+      "promptText": "Which word starts with the /m/ sound?",
+      "correctAnswer": "map",
+      "options": ["map", "tap", "cap", "nap"],
+      "imageKey": "🗺️"
+    },
+    {
+      "id": "p2-08",
+      "promptText": "Which word starts with the /d/ sound?",
+      "correctAnswer": "dog",
+      "options": ["dog", "log", "fog", "hog"],
+      "imageKey": "🐕"
+    },
+    {
+      "id": "p2-09",
+      "promptText": "Which word starts with the /g/ sound?",
+      "correctAnswer": "got",
+      "options": ["got", "hot", "pot", "lot"],
+      "imageKey": "👍"
+    },
+    {
+      "id": "p2-10",
+      "promptText": "Which word has the /o/ sound in the middle?",
+      "correctAnswer": "hot",
+      "options": ["hot", "hat", "hit", "hut"],
+      "imageKey": "🔥"
+    },
+    {
+      "id": "p2-11",
+      "promptText": "Which word starts with the /c/ sound?",
+      "correctAnswer": "cat",
+      "options": ["cat", "bat", "sat", "mat"],
+      "imageKey": "🐱"
+    },
+    {
+      "id": "p2-12",
+      "promptText": "Which word starts with the /k/ sound?",
+      "correctAnswer": "kit",
+      "options": ["kit", "sit", "bit", "fit"],
+      "imageKey": "🧰"
+    },
+    {
+      "id": "p2-13",
+      "promptText": "Which word ends with the /ck/ sound?",
+      "correctAnswer": "duck",
+      "options": ["duck", "dug", "dust", "dump"],
+      "imageKey": "🦆"
+    },
+    {
+      "id": "p2-14",
+      "promptText": "Which word has the /e/ sound in the middle?",
+      "correctAnswer": "bed",
+      "options": ["bed", "bad", "bid", "bud"],
+      "imageKey": "🛏️"
+    },
+    {
+      "id": "p2-15",
+      "promptText": "Which word has the /u/ sound in the middle?",
+      "correctAnswer": "cup",
+      "options": ["cup", "cap", "cop", "dip"],
+      "imageKey": "☕"
+    },
+    {
+      "id": "p2-16",
+      "promptText": "Which word starts with the /r/ sound?",
+      "correctAnswer": "run",
+      "options": ["run", "sun", "fun", "bun"],
+      "imageKey": "🏃"
+    },
+    {
+      "id": "p2-17",
+      "promptText": "Which word starts with the /h/ sound?",
+      "correctAnswer": "hat",
+      "options": ["hat", "cat", "bat", "mat"],
+      "imageKey": "🎩"
+    },
+    {
+      "id": "p2-18",
+      "promptText": "Which word starts with the /b/ sound?",
+      "correctAnswer": "bat",
+      "options": ["bat", "cat", "hat", "sat"],
+      "imageKey": "🦇"
+    },
+    {
+      "id": "p2-19",
+      "promptText": "Which word starts with the /f/ sound?",
+      "correctAnswer": "fox",
+      "options": ["fox", "box", "dog", "log"],
+      "imageKey": "🦊"
+    },
+    {
+      "id": "p2-20",
+      "promptText": "Which word starts with the /l/ sound?",
+      "correctAnswer": "lip",
+      "options": ["lip", "tip", "dip", "sip"],
+      "imageKey": "👄"
+    }
+  ]
+}

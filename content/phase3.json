@@ -1,0 +1,147 @@
+{
+  "phase": 3,
+  "title": "Digraph Blending",
+  "description": "Recognise and blend digraphs and trigraphs into words.",
+  "levels": [
+    {
+      "id": "p3-01",
+      "promptText": "Which word starts with the 'ch' sound?",
+      "correctAnswer": "chip",
+      "options": ["chip", "ship", "tip", "drip"],
+      "imageKey": "🍟"
+    },
+    {
+      "id": "p3-02",
+      "promptText": "Which word starts with the 'sh' sound?",
+      "correctAnswer": "shop",
+      "options": ["shop", "chop", "stop", "drop"],
+      "imageKey": "🏪"
+    },
+    {
+      "id": "p3-03",
+      "promptText": "Which word starts with the 'th' sound?",
+      "correctAnswer": "thin",
+      "options": ["thin", "chin", "shin", "pin"],
+      "imageKey": "🤏"
+    },
+    {
+      "id": "p3-04",
+      "promptText": "Which word ends with the 'ng' sound?",
+      "correctAnswer": "king",
+      "options": ["king", "kind", "kiss", "kick"],
+      "imageKey": "👑"
+    },
+    {
+      "id": "p3-05",
+      "promptText": "Which word has the 'ai' sound?",
+      "correctAnswer": "rain",
+      "options": ["rain", "run", "red", "rip"],
+      "imageKey": "🌧️"
+    },
+    {
+      "id": "p3-06",
+      "promptText": "Which word has the 'ee' sound?",
+      "correctAnswer": "tree",
+      "options": ["tree", "trip", "trap", "tram"],
+      "imageKey": "🌳"
+    },
+    {
+      "id": "p3-07",
+      "promptText": "Which word has the 'igh' sound?",
+      "correctAnswer": "night",
+      "options": ["night", "nest", "net", "nap"],
+      "imageKey": "🌙"
+    },
+    {
+      "id": "p3-08",
+      "promptText": "Which word has the 'oa' sound?",
+      "correctAnswer": "boat",
+      "options": ["boat", "boot", "beat", "bat"],
+      "imageKey": "⛵"
+    },
+    {
+      "id": "p3-09",
+      "promptText": "Which word has the long 'oo' sound?",
+      "correctAnswer": "moon",
+      "options": ["moon", "man", "mop", "mud"],
+      "imageKey": "🌝"
+    },
+    {
+      "id": "p3-10",
+      "promptText": "Which word has the 'ar' sound?",
+      "correctAnswer": "car",
+      "options": ["car", "cup", "cut", "cot"],
+      "imageKey": "🚗"
+    },
+    {
+      "id": "p3-11",
+      "promptText": "Which word has the 'or' sound?",
+      "correctAnswer": "fork",
+      "options": ["fork", "fish", "frog", "fun"],
+      "imageKey": "🍴"
+    },
+    {
+      "id": "p3-12",
+      "promptText": "Which word has the 'ur' sound?",
+      "correctAnswer": "burn",
+      "options": ["burn", "barn", "born", "bean"],
+      "imageKey": "🔥"
+    },
+    {
+      "id": "p3-13",
+      "promptText": "Which word has the 'ow' sound?",
+      "correctAnswer": "cow",
+      "options": ["cow", "cot", "cup", "cut"],
+      "imageKey": "🐄"
+    },
+    {
+      "id": "p3-14",
+      "promptText": "Which word has the 'oi' sound?",
+      "correctAnswer": "coin",
+      "options": ["coin", "cone", "cane", "corn"],
+      "imageKey": "🪙"
+    },
+    {
+      "id": "p3-15",
+      "promptText": "Which word has the 'ear' sound?",
+      "correctAnswer": "hear",
+      "options": ["hear", "hair", "ham", "hug"],
+      "imageKey": "👂"
+    },
+    {
+      "id": "p3-16",
+      "promptText": "Which word has the 'air' sound?",
+      "correctAnswer": "fair",
+      "options": ["fair", "for", "far", "fur"],
+      "imageKey": "🎡"
+    },
+    {
+      "id": "p3-17",
+      "promptText": "Which word has the 'ure' sound?",
+      "correctAnswer": "sure",
+      "options": ["sure", "sore", "sir", "sat"],
+      "imageKey": "✅"
+    },
+    {
+      "id": "p3-18",
+      "promptText": "Which word ends with the 'er' sound?",
+      "correctAnswer": "mixer",
+      "options": ["mixer", "miss", "mist", "mint"],
+      "imageKey": "🥣"
+    },
+    {
+      "id": "p3-19",
+      "promptText": "Which word has the short 'oo' sound?",
+      "correctAnswer": "book",
+      "options": ["book", "bake", "bike", "bark"],
+      "imageKey": "📚"
+    },
+    {
+      "id": "p3-20",
+      "promptText": "Which word ends with the 'sh' sound?",
+      "correctAnswer": "fish",
+      "options": ["fish", "fist", "fill", "fig"],
+      "imageKey": "🐟"
+    }
+  ]
+}
