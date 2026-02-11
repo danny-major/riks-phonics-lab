@@ -34,4 +34,10 @@
     color: var(--foreground);
     font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
   }
+
+  .font-dyslexia {
+    font-family: "OpenDyslexic", "Comic Sans MS", cursive;
+    letter-spacing: 0.05em;
+    word-spacing: 0.1em;
+  }
 }
