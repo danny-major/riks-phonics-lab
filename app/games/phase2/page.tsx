@@ -14,6 +14,15 @@ import type { Level } from "@/lib/types";
 
 const levels = phase2.levels as Level[];
 
+function shuffle<T>(arr: T[]): T[] {
+  const a = [...arr];
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
+}
+
 type LevelStatus = "playing" | "retry" | "revealed" | "correct";
 
 export default function Phase2Game() {
@@ -22,8 +31,16 @@ export default function Phase2Game() {
 
   const [status, setStatus] = useState<LevelStatus>("playing");
   const [wrongChoice, setWrongChoice] = useState<string | null>(null);
+  const [shuffledOptions, setShuffledOptions] = useState<string[]>([]);
 
   const level = session.currentLevel;
+
+  // Shuffle options client-side to avoid hydration mismatch
+  useEffect(() => {
+    if (level) {
+      setShuffledOptions(shuffle(level.options));
+    }
+  }, [level?.id]); // eslint-disable-line react-hooks/exhaustive-deps
 
   // Auto-speak the prompt when a new level loads
   useEffect(() => {
@@ -96,7 +113,7 @@ export default function Phase2Game() {
       >
         {/* Option buttons — 2×2 grid */}
         <div className="grid grid-cols-2 gap-3">
-          {level.options.map((option) => {
+          {shuffledOptions.map((option) => {
             let btnClass =
               "min-h-[64px] w-full rounded-2xl border-2 px-4 py-3 text-xl font-bold transition-all duration-150 select-none ";
 
