@@ -1,5 +1,6 @@
 import AppShell from "@/components/AppShell";
 import BigButton from "@/components/BigButton";
+import RikMascot from "@/components/RikMascot";
 import RikSpeechBubble from "@/components/RikSpeechBubble";
 
 export default function Home() {
@@ -15,6 +16,8 @@ export default function Home() {
         </RikSpeechBubble>
 
         <BigButton>Start</BigButton>
+
+        <RikMascot size={180} />
       </div>
 
       {/* Footer */}
